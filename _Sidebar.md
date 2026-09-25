@@ -13,6 +13,7 @@
 - [10. Portal Layers: Data, Replication, Discovery, Reputation](10-portal)
 - [11. UX Redesign — Calm, Private-by-Default Client](11-ux-redesign)
 - [12. Windows build (MSYS2 / MSVC)](12-windows)
+- [13. Hosting SDK & `nysiris` CLI](13-sdk-cli)
 
 ---
 
