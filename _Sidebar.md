@@ -14,6 +14,7 @@
 - [11. UX Redesign — Calm, Private-by-Default Client](11-ux-redesign)
 - [12. Windows build (MSYS2 / MSVC)](12-windows)
 - [13. Hosting SDK & `nysiris` CLI](13-sdk-cli)
+- [14. Nysiris-Core: extracted protocol & transport](14-nysiris-core)
 
 ---
 
