@@ -15,6 +15,7 @@
 - [12. Windows build (MSYS2 / MSVC)](12-windows)
 - [13. Hosting SDK & `nysiris` CLI](13-sdk-cli)
 - [14. Nysiris-Core: extracted protocol & transport](14-nysiris-core)
+- [15. Browser Document, Tabs, and Unified Navigation](15-browser-navigation)
 
 ---
 
