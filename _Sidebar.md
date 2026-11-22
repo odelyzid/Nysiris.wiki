@@ -16,6 +16,7 @@
 - [13. Hosting SDK & `nysiris` CLI](13-sdk-cli)
 - [14. Nysiris-Core: extracted protocol & transport](14-nysiris-core)
 - [15. Browser Document, Tabs, and Unified Navigation](15-browser-navigation)
+- [16. nysiris-shop: Signed Listings, Private Orders, Local Reputation](16-shop)
 
 ---
 
